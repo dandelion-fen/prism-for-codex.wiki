@@ -2,11 +2,11 @@
 
 **Current: Prism Standalone 0.9.0-alpha.5 · Windows x64 preview**
 
-**[Download alpha.5](https://github.com/dandelion-fen/codex-tweaks-prism-local/releases/tag/v0.9.0-alpha.5) · [Install and connect](Standalone) · [Daily use](Daily-Use)**
+**[Download alpha.5](https://github.com/dandelion-fen/prism-for-codex/releases/tag/v0.9.0-alpha.5) · [Install and connect](Standalone) · [Daily use](Daily-Use)**
 
 Prism combines themes, glass, wallpapers/history, conversation tools and local usage statistics in one independent application. **The runtime is bundled: extract the folder and open Prism.exe.** Install and sign in to Codex normally, then extract the full Prism portable ZIP and open **Prism.exe**.
 
-![Prism in the actual Windows Codex workspace](https://raw.githubusercontent.com/dandelion-fen/codex-tweaks-prism-local/main/docs/images/windows-live-prism-overview.png)
+![Prism in the actual Windows Codex workspace](https://raw.githubusercontent.com/dandelion-fen/prism-for-codex/main/docs/images/windows-live-prism-overview.png)
 
 *Owner-supplied alpha.4 capture, provided on 2026-12-08. The seven-day overview contains real partial usage and known reference-cost estimates. Current guides/downloads use alpha.5, so some earlier labels differ. Wallpaper rights remain with their owners. See the [live screenshot gallery](Screenshots) for all three captures.*
 
@@ -27,7 +27,7 @@ Prism combines themes, glass, wallpapers/history, conversation tools and local u
 - Six verified OpenAI Standard price entries, dated **2026-12-08**, with source/date and build labels in the usage dialog.
 - Four themes, optical/task effects, local wallpaper, Alcy shuffle/history and loaded-message tools.
 
-![Historical daily costs, synthetic example](https://raw.githubusercontent.com/dandelion-fen/codex-tweaks-prism-local/main/docs/images/standalone-history-costs.png)
+![Historical daily costs, synthetic example](https://raw.githubusercontent.com/dandelion-fen/prism-for-codex/main/docs/images/standalone-history-costs.png)
 
 *Implemented UI using synthetic model names and amounts. Partial, unknown and known-zero costs are distinguished.*
 
@@ -35,10 +35,10 @@ Prism combines themes, glass, wallpapers/history, conversation tools and local u
 
 The control window and detailed usage dialog must show **0.9.0-alpha.5**. Prism should report **已连接 Codex**, and the Codex palette/chart/shuffle controls should respond. A downloaded new ZIP does not replace a running old instance. Exit Prism completely and update desktop, Start-menu and pinned shortcuts to the new EXE.
 
-The current validation includes **138 unit tests**, browser regressions, native layouts at 100/125/150/200%, and the alpha.4 reference build loaded in the actual Codex installation with historical costs visible. See [validation](https://github.com/dandelion-fen/codex-tweaks-prism-local/blob/main/docs/STANDALONE-VALIDATION.md).
+The current validation includes **138 unit tests**, browser regressions, native layouts at 100/125/150/200%, and the alpha.4 reference build loaded in the actual Codex installation with historical costs visible. See [validation](https://github.com/dandelion-fen/prism-for-codex/blob/main/docs/STANDALONE-VALIDATION.md).
 
 The build is an unsigned Windows x64 alpha. Other host versions and platforms need separate validation.
 
 ## License
 
-Prism is GPL-3.0-only. See the repository notices for contributor credits and component licenses. [Image provenance](https://github.com/dandelion-fen/codex-tweaks-prism-local/blob/main/docs/images/README.md) records synthetic and owner-supplied captures. Wallpaper rights remain separate.
+Prism is GPL-3.0-only. See the repository notices for contributor credits and component licenses. [Image provenance](https://github.com/dandelion-fen/prism-for-codex/blob/main/docs/images/README.md) records synthetic and owner-supplied captures. Wallpaper rights remain separate.

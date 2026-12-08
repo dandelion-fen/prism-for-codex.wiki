@@ -4,7 +4,7 @@
 
 ## 1. Download and extract
 
-Open the [alpha.5 release](https://github.com/dandelion-fen/codex-tweaks-prism-local/releases/tag/v0.9.0-alpha.5) and download:
+Open the [alpha.5 release](https://github.com/dandelion-fen/prism-for-codex/releases/tag/v0.9.0-alpha.5) and download:
 
 - **Prism-Standalone-0.9.0-alpha.5-win-x64.zip** — runnable folder, runtime, English/Chinese guides, legal notices and corresponding source.
 - **Prism-Standalone-0.9.0-alpha.5-win-x64.zip.sha256** — checksum for that ZIP.
@@ -31,7 +31,7 @@ New launches use **127.0.0.1:9346**. An existing **9335** connection is reused o
 
 Confirm **0.9.0-alpha.5**, **已连接 Codex**, and working palette/chart/shuffle buttons in Codex.
 
-![Current control center](https://raw.githubusercontent.com/dandelion-fen/codex-tweaks-prism-local/main/docs/images/standalone-control-center.png)
+![Current control center](https://raw.githubusercontent.com/dandelion-fen/prism-for-codex/main/docs/images/standalone-control-center.png)
 
 *Native render with synthetic example counts; no private account data.*
 
@@ -50,7 +50,7 @@ Confirm **0.9.0-alpha.5**, **已连接 Codex**, and working palette/chart/shuffl
 
 The title bar supports drag, resize, maximize and minimize. X hides the app to its tray; double-click the tray icon to reopen. Price notifications do not replace the connection status.
 
-![Prism connected window and expanded activity in actual use](https://raw.githubusercontent.com/dandelion-fen/codex-tweaks-prism-local/main/docs/images/windows-live-prism-control-center.png)
+![Prism connected window and expanded activity in actual use](https://raw.githubusercontent.com/dandelion-fen/prism-for-codex/main/docs/images/windows-live-prism-control-center.png)
 
 *Owner-supplied crop of the alpha.4 window, provided on 2026-12-08. It shows a connected state, Today tokens and expanded activity with an incomplete-history warning. These are real captured values. For this installation, check alpha.5; the synthetic full-window image above shows the current build.*
 
@@ -62,7 +62,7 @@ Open **Prism 用量统计** in Codex. Choose Today/7/30/90/all dates and a model
 
 The bundled official **Standard / short-context** price snapshot was verified **2026-12-08** for **gpt-6.2-astra, gpt-6.2-sol, gpt-6-astra, gpt-6.1-sol, gpt-5.6-sol and gpt-5.5**. It is used before old local rates, without an API key or network price fetch. The detailed panel displays its build version, source link and price date.
 
-![Daily costs and pricing source](https://raw.githubusercontent.com/dandelion-fen/codex-tweaks-prism-local/main/docs/images/standalone-history-costs.png)
+![Daily costs and pricing source](https://raw.githubusercontent.com/dandelion-fen/prism-for-codex/main/docs/images/standalone-history-costs.png)
 
 *Synthetic regression capture. Actual amounts depend on the locally collected usage.*
 
@@ -70,7 +70,7 @@ Mixed pricing shows **已知参考费用**, excluding unpriced usage. Partial da
 
 Other exact models can use optional rates in **pricing.json**, or **导入参考价**. Existing local price files are preserved. Rates are USD per million tokens, with cached input included in input and reasoning included in output.
 
-Historical usage uses the current reference snapshot. This does not reconstruct historical rates, actual speed tiers, long-context premiums, cache-write quantities, tools, regional processing or relay invoices. Price updates are bundled, not automatically fetched. See [official price provenance](https://github.com/dandelion-fen/codex-tweaks-prism-local/blob/main/docs/OFFICIAL-REFERENCE-PRICES.md).
+Historical usage uses the current reference snapshot. This does not reconstruct historical rates, actual speed tiers, long-context premiums, cache-write quantities, tools, regional processing or relay invoices. Price updates are bundled, not automatically fetched. See [official price provenance](https://github.com/dandelion-fen/prism-for-codex/blob/main/docs/OFFICIAL-REFERENCE-PRICES.md).
 
 ## Data and completeness
 
@@ -110,4 +110,4 @@ To remove Prism, exit it and remove only the extracted program folder. Data/sett
 
 ## Validation boundary
 
-Reference: Windows x64, Codex **26.1201.5006.0**. The alpha.4 reference build was loaded on the actual **9346** connection and displayed an estimate and historical daily costs. **138 unit tests**, isolated RPC/injection/reload/cleanup, historical-cost/Today/home/detail regressions and native 100/125/150/200% layouts passed. See [validation](https://github.com/dandelion-fen/codex-tweaks-prism-local/blob/main/docs/STANDALONE-VALIDATION.md). This remains an unsigned alpha, not validation of every host/platform.
+Reference: Windows x64, Codex **26.1201.5006.0**. The alpha.4 reference build was loaded on the actual **9346** connection and displayed an estimate and historical daily costs. **138 unit tests**, isolated RPC/injection/reload/cleanup, historical-cost/Today/home/detail regressions and native 100/125/150/200% layouts passed. See [validation](https://github.com/dandelion-fen/prism-for-codex/blob/main/docs/STANDALONE-VALIDATION.md). This remains an unsigned alpha, not validation of every host/platform.

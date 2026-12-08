@@ -4,7 +4,7 @@ The project owner supplied these three Windows captures on **2026-12-08**. They 
 
 ## Workspace and local usage overview
 
-![Prism workspace with wallpaper and seven-day usage](https://raw.githubusercontent.com/dandelion-fen/codex-tweaks-prism-local/main/docs/images/windows-live-prism-overview.png)
+![Prism workspace with wallpaper and seven-day usage](https://raw.githubusercontent.com/dandelion-fen/prism-for-codex/main/docs/images/windows-live-prism-overview.png)
 
 The live Codex workspace shows the wallpaper, glass surfaces, floating Prism controls and inline new-chat usage overview. **7 天** selects seven days. The visible token totals are real collected usage; **已知参考费用** excludes unpriced usage. The incomplete-history notice means some earlier cumulative baselines are unavailable.
 
@@ -12,7 +12,7 @@ These are reference estimates, not an invoice, balance or claim of complete hist
 
 ## Saved wallpaper records
 
-![Prism wallpaper records and current-picture marker](https://raw.githubusercontent.com/dandelion-fen/codex-tweaks-prism-local/main/docs/images/windows-live-prism-wallpaper-history.png)
+![Prism wallpaper records and current-picture marker](https://raw.githubusercontent.com/dandelion-fen/prism-for-codex/main/docs/images/windows-live-prism-wallpaper-history.png)
 
 The history panel shows saved thumbnails, timestamps, the current-picture marker and the **栗次元 / Alcy** source credit. It reports **29 saved pictures** at capture time. Click shuffle to request a new picture; hover over it or use its arrow to open records, then choose a thumbnail to restore a saved picture. See [Wallpapers](Wallpapers).
 
@@ -20,10 +20,10 @@ Wallpaper and thumbnail artwork retain their original rights. Publishing a scree
 
 ## Native control window and activity
 
-![Prism native control window with activity expanded](https://raw.githubusercontent.com/dandelion-fen/codex-tweaks-prism-local/main/docs/images/windows-live-prism-control-center.png)
+![Prism native control window with activity expanded](https://raw.githubusercontent.com/dandelion-fen/prism-for-codex/main/docs/images/windows-live-prism-control-center.png)
 
 This owner-provided crop shows **0.9.0-alpha.4**, **已连接 Codex**, the Today token count, automatic collection and expanded recent activity. Its Today value and the workspace's seven-day totals are different selections. The incomplete-history warning remains visible.
 
 To install the current version, use [Installation](Installation) and check **0.9.0-alpha.5** in the control window and statistics dialog. The [full setup guide](Standalone) also includes a current-build native render with clearly labeled synthetic counts.
 
-See [image provenance](https://github.com/dandelion-fen/codex-tweaks-prism-local/blob/main/docs/images/README.md) for the distinction between these live captures and generated test images.
+See [image provenance](https://github.com/dandelion-fen/prism-for-codex/blob/main/docs/images/README.md) for the distinction between these live captures and generated test images.

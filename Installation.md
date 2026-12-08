@@ -6,7 +6,7 @@ Prism is a desktop companion with its own control window, loader, bundled runtim
 
 ## Download
 
-Open the [current release](https://github.com/dandelion-fen/codex-tweaks-prism-local/releases/tag/v0.9.0-alpha.5) and download **Prism-Standalone-0.9.0-alpha.5-win-x64.zip**. A SHA256 checksum is provided alongside it.
+Open the [current release](https://github.com/dandelion-fen/prism-for-codex/releases/tag/v0.9.0-alpha.5) and download **Prism-Standalone-0.9.0-alpha.5-win-x64.zip**. A SHA256 checksum is provided alongside it.
 
 Extract the **entire folder** into a permanent location. Keep **Prism.exe**, **app/** and **runtime/** together. No terminal command or separate runtime installation is needed for the portable application.
 
@@ -18,7 +18,7 @@ Extract the **entire folder** into a permanent location. Keep **Prism.exe**, **a
 4. If Codex is running without a usable local connection, save work and fully exit Codex before clicking **连接 Codex**.
 5. Check **0.9.0-alpha.5**, **已连接 Codex**, and working palette/chart/shuffle controls in Codex.
 
-![Prism control window](https://raw.githubusercontent.com/dandelion-fen/codex-tweaks-prism-local/main/docs/images/standalone-control-center.png)
+![Prism control window](https://raw.githubusercontent.com/dandelion-fen/prism-for-codex/main/docs/images/standalone-control-center.png)
 
 *Implemented native UI with synthetic example counts.*
 
